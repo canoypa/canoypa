@@ -6,9 +6,9 @@ I'm a Japanese software developer, and I love cats 😺 and tea 🫖.
 
 <!-- readme-stats:contributions:start -->
     Repositories   : 184
-    Issues         : 1527
-    Commits        : 9268
-    Pull-Requests  : 1790
+    Issues         : 1555
+    Commits        : 9300
+    Pull-Requests  : 1805
     Stars Earned   : 12
     Contributed To : 0
 <!-- readme-stats:contributions:end -->
@@ -16,9 +16,9 @@ I'm a Japanese software developer, and I love cats 😺 and tea 🫖.
 ### Most Used Languages
 
 <!-- readme-stats:most-used-languages:start -->
-    TypeScript 29.42% | ████████████████████
-    Dart       25.49% | █████████████████
-    Ruby        9.15% | ██████
-    Java        6.46% | ████
-    HTML        5.49% | ███▌
+    TypeScript 29.37% | ████████████████████
+    Dart       25.61% | █████████████████
+    Ruby        9.13% | ██████
+    Java        6.45% | ████
+    HTML        5.48% | ███▌
 <!-- readme-stats:most-used-languages:end -->
