@@ -6,9 +6,9 @@ I'm a Japanese software developer, and I love cats 😺 and tea 🫖.
 
 <!-- readme-stats:contributions:start -->
     Repositories   : 183
-    Issues         : 1705
+    Issues         : 1721
     Commits        : 9481
-    Pull-Requests  : 2001
+    Pull-Requests  : 2016
     Stars Earned   : 12
     Contributed To : 0
 <!-- readme-stats:contributions:end -->
