@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>canoypa/renovate-config", "customManagers:githubActionsVersions"],
+  "packageRules": [
+    {
+      "description": "minor 以下の更新を自動マージ",
+      // README を更新する workflow は PR の CI では動かないが、壊れても README の
+      // 数字が更新されないだけで、すぐ戻せる
+      "matchUpdateTypes": ["minor", "patch", "digest"],
+      "automerge": true
+    }
+  ]
+}
