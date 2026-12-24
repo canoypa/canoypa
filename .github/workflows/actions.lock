@@ -5,8 +5,8 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/update-stats.yml':
         - 'actions/checkout@v7.0.1'
+        - 'actions/create-github-app-token@v3.5.0'
         - 'canoypa/readme-stats-action@v0.3.1'
-        - 'endbug/add-and-commit@v11.1.1'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -15,13 +15,13 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
+    'actions/create-github-app-token@v3.5.0':
+        ref: 'v3.5.0'
+        commit: 'sha1-acaece7d8da19e4b5d04e168913c70a76932682e'
+        owner_id: 44036562
+        repo_id: 642580244
     'canoypa/readme-stats-action@v0.3.1':
         ref: 'v0.3.1'
         commit: 'sha1-631b2d8be60beb5fe66abb95106ba0b71ba39586'
         owner_id: 41741040
         repo_id: 545873663
-    'endbug/add-and-commit@v11.1.1':
-        ref: 'v11.1.1'
-        commit: 'sha1-cc9c08ba6c8df3b93a8f2db63e89b98368ae2ae8'
-        owner_id: 26386270
-        repo_id: 209101661
